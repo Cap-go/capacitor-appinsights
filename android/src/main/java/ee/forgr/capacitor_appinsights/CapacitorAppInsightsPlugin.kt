@@ -12,7 +12,7 @@ import com.appinsights.PanelSDKState
 @CapacitorPlugin(name = "CapacitorAppInsights")
 class CapacitorAppInsightsPlugin : Plugin() {
 
-    private val pluginVersion = "0.0.1"
+    private val pluginVersion = "8.0.69"
 
     companion object {
         private const val TAG = "CapacitorAppInsights"
